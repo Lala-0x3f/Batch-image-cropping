@@ -1,0 +1,10 @@
+transformers
+accelerate
+safetensors
+huggingface_hub
+rich
+pillow
+tqdm
+timm
+kornia
+gradio
